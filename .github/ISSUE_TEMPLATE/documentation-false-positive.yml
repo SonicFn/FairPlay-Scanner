@@ -1,0 +1,15 @@
+name: Documentation or false-positive concern
+description: Report unclear documentation or a legitimate-software concern without personal data.
+title: "[docs/fp] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not post player reports, personal data, credentials, webhook URLs, or evasion details.
+  - type: textarea
+    id: concern
+    attributes:
+      label: Concern
+      description: Describe the document or legitimate software category and why it matters.
+    validations:
+      required: true
