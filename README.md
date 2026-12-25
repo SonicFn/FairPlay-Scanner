@@ -31,7 +31,7 @@ supervised checks in Sonic Fortnite prize customs. It is being calibrated to
 help admins review observable evidence when a player is flagged, without
 turning generic suspicion into an accusation.
 
-Maintained by **SonicFn**, organizer of Sonic Fortnite prize customs.
+Maintained by **SonicFn**.
 
 ## Why it exists
 

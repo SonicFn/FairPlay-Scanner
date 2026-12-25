@@ -52,7 +52,7 @@ tool. Tournament decisions remain the organizer's responsibility.
 
 ## Tickets and appeals
 
-Players can open a private ticket on the Sonic custom server to request
+Players can open a private ticket on the Sonic server to request
 clarification, report a false-positive concern, exercise privacy rights, or
 appeal an unresolved outcome. Player reports and personal data must not be
 posted in public channels.
