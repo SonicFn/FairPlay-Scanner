@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="assets/aurora-header.jpg" alt="FairPlay Scanner — Aurora" width="100%">
+</p>
+
+<p align="center">
   <img src="assets/fairplay-mark.svg" width="88" height="88" alt="FairPlay Scanner shield mark">
 </p>
 
@@ -9,9 +13,9 @@
 <p align="center">Specific evidence · Declared coverage · Privacy by design · Human review</p>
 
 <p align="center">
-  <a href="docs/VALIDATION.md"><img alt="Status: beta calibration" src="https://img.shields.io/badge/status-beta%20calibration-0B1F4A?style=flat-square"></a>
-  <img alt="Scope: internal Sonic" src="https://img.shields.io/badge/scope-internal%20Sonic-475569?style=flat-square">
-  <img alt="Platform: Windows" src="https://img.shields.io/badge/platform-Windows-155EEF?style=flat-square">
+  <a href="docs/VALIDATION.md"><img alt="Status: beta calibration" src="https://img.shields.io/badge/status-beta%20calibration-8B5CF6?style=flat-square"></a>
+  <img alt="Scope: internal Sonic" src="https://img.shields.io/badge/scope-internal%20Sonic-22D3EE?style=flat-square">
+  <img alt="Platform: Windows" src="https://img.shields.io/badge/platform-Windows-0B1120?style=flat-square">
 </p>
 
 <p align="center">
@@ -98,3 +102,5 @@ Games, Fortnite, Discord, or Anthropic.
 ---
 
 Last reviewed: 2026-12-21 · Maintained by SonicFn
+
+<sub>Sonic Defence V1 · l'IA di AldoZ per la FairPlay Suite</sub>
